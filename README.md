@@ -2,7 +2,7 @@
 
 A production-grade real-time data pipeline that processes Reddit posts from financial subreddits, performs sentiment analysis using Apache Spark Structured Streaming, and stores results in AWS.
 
-## ï¿½ï¿½ï¸ Architecture
+## Architecture
 ```
 Reddit API â†’ Python Producer â†’ AWS Kinesis â†’ Spark Streaming â†’ PostgreSQL/S3
                                                     â†“
@@ -11,7 +11,7 @@ Reddit API â†’ Python Producer â†’ AWS Kinesis â†’ Spark Streaming â†’ PostgreSQ
                                             Streamlit Dashboard
 ```
 
-## í» ï¸ Tech Stack
+## Tech Stack
 
 - **Data Collection**: Python, PRAW (Reddit API)
 - **Message Queue**: AWS Kinesis Data Streams
@@ -21,9 +21,9 @@ Reddit API â†’ Python Producer â†’ AWS Kinesis â†’ Spark Streaming â†’ PostgreSQ
 - **Sentiment Analysis**: VADER
 - **Visualization**: Streamlit
 
-## íº€ Current Status
+## Current Status
 
-í´¨ **Work in Progress** - Building step-by-step
+**Work in Progress** - Building step-by-step
 
 - [x] Project structure created
 - [x] Git repository initialized
@@ -33,7 +33,7 @@ Reddit API â†’ Python Producer â†’ AWS Kinesis â†’ Spark Streaming â†’ PostgreSQ
 - [ ] Airflow DAGs
 - [ ] Dashboard
 
-## í³Š What This Demonstrates
+## What This Demonstrates
 
 - Real-time stream processing
 - Cloud-native architecture (AWS)
@@ -41,7 +41,7 @@ Reddit API â†’ Python Producer â†’ AWS Kinesis â†’ Spark Streaming â†’ PostgreSQ
 - Production-grade error handling
 - Workflow orchestration
 
-## í±¤ Author
+## Author
 
 Mohammad Mahmud
 - LinkedIn: [linkedin.com/in/mahmud45](https://linkedin.com/in/mahmud45)
